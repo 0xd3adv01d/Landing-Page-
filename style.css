@@ -1,0 +1,183 @@
+body{
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+}
+
+.section-1{
+    display: flex;
+    flex-direction: column;
+    background-color: #1F2937;
+    padding: 1em 10em 5%;
+    gap: 5em;
+}
+
+.header-1{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;;
+}
+
+.header-1 h2{
+    color: #F9FAF8;
+    font-size: 24px;
+}    
+ul{
+    color: #E5E7EB;
+}    
+
+
+li{
+    list-style: none;
+    display: inline;
+    padding-left: 2em;
+}
+
+
+.header-2{
+    display: flex;
+    justify-content: space-between;
+    gap: 100px;
+}    
+
+.header-2 div{
+    display: flex;
+    flex-direction: column;
+    width: 450px; 
+    justify-content: center;
+    
+}    
+
+.header-2 div h1{
+    font-size: 48px;
+    color: #F9FAF8;
+    font-weight: 900;
+    margin: 0;
+}        
+
+.header-2 div p{
+    font-size: 18px;
+    color: #F9FAF8;
+}        
+
+
+.header-2 div button{
+    width: 6em;
+    height: 2em;
+    text-align: center;
+    border-radius: 5px;
+    border: 0;
+    background-color: #3882F6;
+    color: #E5E7EB;
+    font-weight: bold;
+}    
+
+.header-2 img{
+    width: 450px;
+}        
+
+
+.section-2{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px;
+    gap: 40px;
+}
+
+.section-2 h3{
+    font-size: 38px;
+}
+
+.cards{
+    display: flex;
+    justify-content: space-around;
+    flex: 1;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.card{
+    /* display: flex;
+    flex-direction: column; */
+    width: 200px;
+    flex: 1;
+}
+
+.card img{
+    width: 200px;
+}
+
+.card p{
+    text-align: center;
+}
+
+
+img{
+    border-radius: 10px;
+}
+
+
+
+.section-3{
+    display: flex;
+    flex-direction: column;
+    background-color: #E5E7EB;
+    padding: 100px 300px;
+}
+
+.quote{
+    font-size: 36px;
+    font-style: italic;
+    color: #1F2937;   
+    font-weight: 300;
+    margin: 0;
+}
+
+.quote2{
+    font-weight: bold;
+    text-align: end;
+}
+
+
+.section-4{
+    display: flex;
+    justify-content: center;
+    margin: 100px 400px;
+    background-color: #3882F6;
+    border-radius: 10px;
+    color: #F9FAF8;
+    padding: 30px 50px;
+}
+
+.content h4{
+    font-size: 30px;
+    margin: 0;
+}
+
+.content p{
+    width: 80%;
+}
+
+
+.section-4 button{
+    width: 6em;
+    height: 2.5em;
+    align-self: center;
+    background-color: #3882F6;
+    color: #F9FAF8;
+    font-weight: bold;
+    border: #F9FAF8 solid 1px;
+    border-radius: 10px;
+}
+
+
+.footer{
+    text-align: center;
+    background-color: #1F2937;
+    color: #F9FAF8;
+    padding: 30px;
+}
+
+/* *{border: 1px solid red;} */
